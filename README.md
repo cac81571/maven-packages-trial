@@ -1,1 +1,1 @@
-"# maven-packages-trial" 
+# maven-packages-trial
