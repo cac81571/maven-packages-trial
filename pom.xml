@@ -1,0 +1,13 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.example</groupId>
+  <artifactId>maven-package-trial-component</artifactId>
+  <version>1.2.0</version>
+
+  <distributionManagement>
+    <repository>
+      <id>github</id>
+      <url>https://maven.pkg.github.com/cac81571/maven-packages-trial</url>
+    </repository>
+  </distributionManagement>
+</project>
